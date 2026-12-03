@@ -7,6 +7,13 @@
 
 import Foundation
 
+public extension Array {
+    
+    mutating func shiftRight() {
+      append(removeFirst())
+    }
+}
+
 public extension Array where Element == [Int] {
     
     subscript(index: (y: Int, x: Int)) -> Int? {

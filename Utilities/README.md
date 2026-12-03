@@ -1,3 +1,3 @@
 # Utilities
 
-Utilities for AoC 2022.
+Utilities for AoC 2026.
